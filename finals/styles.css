@@ -1,0 +1,303 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFF7E8;
+    color: #3D2925;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #9E2A2B;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+header p {
+    margin: 8px 0 0;
+    font-size: 18px;
+}
+
+nav {
+    background-color: #E9A23B;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+nav a {
+    color: #3D2925;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 18px;
+    margin: 4px;
+    border-radius: 5px;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #9E2A2B;
+    color: white;
+}
+
+main {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #9E2A2B;
+    border-bottom: 2px solid #E9A23B;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #9E2A2B;
+}
+
+main a {
+    color: #9E2A2B;
+    font-weight: bold;
+}
+
+main a:hover {
+    color: #667744;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+.image-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.image-gallery figure {
+    margin: 0;
+}
+
+.image-gallery img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.image-gallery figcaption {
+    font-size: 12px;
+    color: #666666;
+    margin-top: 6px;
+    text-align: center;
+}
+
+.image-gallery figcaption a {
+    color: #9E2A2B;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+.box {
+    flex: 1;
+    background-color: #FFF7E8;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #E9A23B;
+}
+
+.dish-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.dish-box {
+    background-color: #FFF7E8;
+    padding: 18px;
+    border: 1px solid #E9A23B;
+    border-radius: 10px;
+}
+
+.dish-box img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.photo-credit {
+    font-size: 12px;
+    color: #666666;
+}
+
+footer {
+    background-color: #3D2925;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+@media screen and (max-width: 800px) {
+    .image-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .image-gallery img {
+        height: 240px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    nav a {
+        display: block;
+        text-align: center;
+        padding: 15px;
+        margin: 3px 0;
+    }
+
+    .image-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .image-gallery img {
+        height: 280px;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .dish-container {
+        grid-template-columns: 1fr;
+    }
+
+    .dish-box img {
+        height: 230px;
+    }
+
+    section {
+        padding: 18px;
+    }
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: white;
+}
+
+caption {
+    font-weight: bold;
+    color: #9E2A2B;
+    padding: 12px;
+    font-size: 17px;
+}
+
+th,
+td {
+    border: 1px solid #E9A23B;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #9E2A2B;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #FFF7E8;
+}
+
+@media screen and (max-width: 600px) {
+    th,
+    td {
+        padding: 8px;
+        font-size: 13px;
+    }
+}
+
+
+#food-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+#food-form label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+#food-form input,
+#food-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #B9A99A;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: white;
+    color: #3D2925;
+}
+
+#food-form button {
+    background-color: #9E2A2B;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+#food-form button:hover {
+    background-color: #667744;
+}
+
+#form-message {
+    color: #667744;
+    font-weight: bold;
+    margin-top: 15px;
+}
