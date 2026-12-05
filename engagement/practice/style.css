@@ -1,0 +1,113 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333333;
+    margin: 0;
+}
+
+header {
+    background-color: skyblue;
+    color: black;
+    text-align: center;
+    padding: 10px;
+}
+
+h1 {
+    font-size: 30px;
+}
+
+nav {
+    background-color: orange;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 15px;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 25px;
+    border: 2px solid #d6a84f;
+    border-radius: 10px;
+}
+
+h2 {
+    color: black;
+}
+
+.program {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+}
+
+.program-box {
+    background-color: #e3ecf7;
+    padding: 20px;
+    border: 1px solid #12345a;
+    border-radius: 8px;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    max-width: 550px;
+}
+
+
+input, select, textarea {
+    padding: 12px;
+    border: 1px solid #999999;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #12345a;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: orange;
+    color: black;
+}
+
+footer {
+    background-color: skyblue;
+    color: black;
+    text-align: center;
+    padding: 15px;
+}
+
+@media screen and (max-width: 600px) {
+    .program-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        display: block;
+        padding: 10px;
+    }
+
+    section {
+        margin: 10px;
+    }
+}

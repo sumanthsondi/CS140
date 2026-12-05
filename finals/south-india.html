@@ -22,6 +22,7 @@
         <a href="south-india.html" class="active">South India</a>
         <a href="spices.html">Indian Spices</a>
         <a href="comparison.html">Food Comparison</a>
+        <a href="street-food.html">Street Food</a>
     </nav>
 
     <main>
@@ -141,83 +142,8 @@
             </div>
         </section>
 
-        <section>
-            <h2>Common Ingredients</h2>
+    
 
-            <p>
-                South Indian cooking uses a variety of grains,
-                lentils, vegetables, herbs and spices. These
-                ingredients are combined in different ways
-                to prepare traditional meals.
-                <a href="https://www.britannica.com/topic/Indian-cuisine">
-                    Learn more about Indian food and ingredients.
-                </a>
-            </p>
-
-            <ul>
-                <li>Rice</li>
-                <li>Coconut and coconut milk</li>
-                <li>Lentils and dal</li>
-                <li>Tamarind</li>
-                <li>Curry leaves</li>
-                <li>Mustard seeds</li>
-                <li>Red and green chilies</li>
-                <li>Turmeric</li>
-            </ul>
-        </section>
-
-
-<section id="food-form">
-    <h2>Share Your Favorite Indian Food</h2>
-
-    <p>
-        We would love to know more about your favorite Indian food!
-        Complete this short form and share your food preferences.
-    </p>
-
-    <form id="favorite-food-form">
-
-        <label for="visitor-name">Your Name:</label>
-        <input
-            type="text"
-            id="visitor-name"
-            name="visitorName"
-            placeholder="Enter your name"
-            required
-        >
-
-        <label for="favorite-dish">Your Favorite Indian Dish:</label>
-        <input
-            type="text"
-            id="favorite-dish"
-            name="favoriteDish"
-            placeholder="Example: Masala Dosa"
-            required
-        >
-
-        <label for="food-region">Which Indian food do you prefer?</label>
-        <select id="food-region" name="foodRegion" required>
-            <option value="">Select a region</option>
-            <option value="North Indian">North Indian Food</option>
-            <option value="South Indian">South Indian Food</option>
-            <option value="Both">Both North and South Indian Food</option>
-        </select>
-
-        <label for="spice-level">How much do you enjoy spicy food?</label>
-        <select id="spice-level" name="spiceLevel" required>
-            <option value="">Select your preference</option>
-            <option value="Not spicy">Not spicy</option>
-            <option value="Mildly spicy">Mildly spicy</option>
-            <option value="Medium spicy">Medium spicy</option>
-            <option value="Very spicy">Very spicy</option>
-        </select>
-
-        <button type="submit">Submit My Answers</button>
-
-    </form>
-
-    <p id="form-message" aria-live="polite"></p>
-</section>
 
         <section>
             <h2>References</h2>
@@ -250,29 +176,7 @@
 </footer>
 
 
-<script>
-    const foodForm = document.getElementById("favorite-food-form");
 
-    foodForm.addEventListener("submit", function(event) {
-        event.preventDefault();
-
-        const visitorName = document.getElementById("visitor-name").value.trim();
-        const favoriteDish = document.getElementById("favorite-dish").value.trim();
-        const foodRegion = document.getElementById("food-region").value;
-        const spiceLevel = document.getElementById("spice-level").value;
-
-        const message = document.getElementById("form-message");
-
-        message.textContent =
-            "Thank you, " + visitorName +
-            "! Your favorite dish is " + favoriteDish +
-            ". You prefer " + foodRegion +
-            " food and enjoy " + spiceLevel.toLowerCase() +
-            " flavors. Thanks for sharing!";
-
-        foodForm.reset();
-    });
-</script>
 
 
 </body>

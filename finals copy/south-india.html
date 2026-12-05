@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>South Indian Food | Indian Food and Cuisine</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Indian Food and Cuisine</h1>
+        <p>Discover the Flavors and Traditions of India</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="north-india.html">North India</a>
+        <a href="south-india.html" class="active">South India</a>
+        <a href="spices.html">Indian Spices</a>
+        <a href="comparison.html">Food Comparison</a>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>Introduction to South Indian Food</h2>
+
+            <p>
+                South Indian cuisine is known for its variety of flavors,
+                traditional recipes and regional cooking styles.
+                It includes foods from Andhra Pradesh, Telangana,
+                Tamil Nadu, Kerala and Karnataka. 
+            
+            </p>
+        </section>
+
+        <section>
+            <h2>Popular South Indian Dishes</h2>
+
+            <div class="dish-container">
+
+                <div class="dish-box">
+                    <img src="images/dosa.jpg"
+                         alt="Mangalore masala dosa served as a South Indian dish">
+
+                    <h3>Masala Dosa</h3>
+
+                    <p>
+                        Masala dosa is a popular South Indian dish
+                        made from fermented rice and lentil batter.
+                        
+                    </p>
+
+                    <p class="photo-credit">
+                        Photo by Yakshitha.
+                        <a href="https://commons.wikimedia.org/wiki/File:Mangalore_Masal_Dosa.jpg">
+                            Image source: Wikimedia Commons
+                        </a>.
+                        <a href="https://creativecommons.org/licenses/by-sa/4.0/">
+                            CC BY-SA 4.0
+                        </a>.
+                    </p>
+                </div>
+
+                <div class="dish-box">
+                    <img src="images/idli.jpg"
+                         alt="Steamed South Indian idli served with sambar and chutney">
+
+                    <h3>Idli</h3>
+
+                    <p>
+                        Idli is a soft, steamed South Indian food
+                        prepared using fermented rice and lentil
+                        batter. 
+                    </p>
+
+                    <p class="photo-credit">
+                        Photo by Soumya Dey.
+                        <a href="https://commons.wikimedia.org/wiki/File:Idli_Sambar.JPG">
+                            Image source: Wikimedia Commons
+                        </a>.
+                        <a href="https://creativecommons.org/licenses/by-sa/3.0/">
+                            CC BY-SA 3.0
+                        </a>.
+                        <a href="https://www.gnu.org/licenses/fdl-1.2.html">
+                            GFDL 1.2 or later
+                        </a>.
+                    </p>
+                </div>
+
+                <div class="dish-box">
+                    <img src="images/sambar.jpg"
+                         alt="Traditional South Indian vegetable sambar">
+
+                    <h3>Sambar</h3>
+
+                    <p>
+                        Sambar is a traditional South Indian lentil
+                        stew prepared with vegetables, tamarind
+                        and a mixture of spices. 
+                    </p>
+
+                    <p class="photo-credit">
+                        Photo by KARANK21.
+                        <a href="https://commons.wikimedia.org/wiki/File:Sambar_2.jpg">
+                            Image source: Wikimedia Commons
+                        </a>.
+                        <a href="https://creativecommons.org/licenses/by-sa/4.0/">
+                            CC BY-SA 4.0
+                        </a>.
+                    </p>
+                </div>
+
+                <div class="dish-box">
+                    <img src="images/andhra-meals.jpg"
+                         alt="Traditional Andhra combo meal served on a banana leaf">
+
+                    <h3>Andhra Meals</h3>
+
+                    <p>
+                        Andhra meals are known for their variety
+                        of flavors and side dishes. A traditional
+                        meal may include rice, dal, vegetable curries.
+                    </p>
+
+                    <p class="photo-credit">
+                        Photo by Anjanadevib.
+                        <a href="https://commons.wikimedia.org/wiki/File:Andhra_Combo_Meal.JPG">
+                            Image source: Wikimedia Commons
+                        </a>.
+                        <a href="https://creativecommons.org/licenses/by-sa/4.0/">
+                            CC BY-SA 4.0
+                        </a>.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+    
+
+<section id="food-form">
+    <h2>Share Your Favorite Indian Food</h2>
+
+    <p>
+        We would love to know more about your favorite Indian food!
+        Complete this short form and share your food preferences.
+    </p>
+
+    <form id="favorite-food-form">
+
+        <label for="visitor-name">Your Name:</label>
+        <input
+            type="text"
+            id="visitor-name"
+            name="visitorName"
+            placeholder="Enter your name"
+            required
+        >
+
+        <label for="favorite-dish">Your Favorite Indian Dish:</label>
+        <input
+            type="text"
+            id="favorite-dish"
+            name="favoriteDish"
+            placeholder="Example: Masala Dosa"
+            required
+        >
+
+        <label for="food-region">Which Indian food do you prefer?</label>
+        <select id="food-region" name="foodRegion" required>
+            <option value="">Select a region</option>
+            <option value="North Indian">North Indian Food</option>
+            <option value="South Indian">South Indian Food</option>
+            <option value="Both">Both North and South Indian Food</option>
+        </select>
+
+        <label for="spice-level">How much do you enjoy spicy food?</label>
+        <select id="spice-level" name="spiceLevel" required>
+            <option value="">Select your preference</option>
+            <option value="Not spicy">Not spicy</option>
+            <option value="Mildly spicy">Mildly spicy</option>
+            <option value="Medium spicy">Medium spicy</option>
+            <option value="Very spicy">Very spicy</option>
+        </select>
+
+        <button type="submit">Submit My Answers</button>
+
+    </form>
+
+    <p id="form-message" aria-live="polite"></p>
+</section>
+
+        <section>
+            <h2>References</h2>
+
+            <ul>
+                <li>
+                    <a href="https://www.britannica.com/topic/Indian-cuisine">
+                        Encyclopaedia Britannica - Indian Cuisine
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.incredibleindia.gov.in/">
+                        Incredible India - Government of India Tourism Website
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.sahapedia.org/">
+                        Sahapedia - Indian Culture and Heritage
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+<footer>
+    <p>&copy; 2026 Peter's Indian Food and Cuisine. All rights reserved.</p>
+</footer>
+
+
+<script>
+    const foodForm = document.getElementById("favorite-food-form");
+
+    foodForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const visitorName = document.getElementById("visitor-name").value.trim();
+        const favoriteDish = document.getElementById("favorite-dish").value.trim();
+        const foodRegion = document.getElementById("food-region").value;
+        const spiceLevel = document.getElementById("spice-level").value;
+
+        const message = document.getElementById("form-message");
+
+        message.textContent =
+            "Thank you, " + visitorName +
+            "! Your favorite dish is " + favoriteDish +
+            ". You prefer " + foodRegion +
+            " food and enjoy " + spiceLevel.toLowerCase() +
+            " flavors. Thanks for sharing!";
+
+        foodForm.reset();
+    });
+</script>
+
+
+</body>
+</html>
